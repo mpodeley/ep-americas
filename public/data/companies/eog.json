@@ -74,7 +74,7 @@
       "source": "sec-us-gaap"
     },
     "market": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-11-23",
       "source": "yfinance"
     },
     "operational": {
@@ -94,15 +94,15 @@
     "cfo_usd": 11340000000,
     "corp_breakeven_usd_bbl": null,
     "country": "US",
-    "dividend_yield_pct": 2.78,
+    "dividend_yield_pct": 2.96,
     "ebitda_usd": 13095000000,
-    "enterprise_value_usd": 77614898829,
-    "ev_ebitda": 5.27,
-    "ev_per_1p_boe_usd": 14.08,
-    "ev_per_boed_usd": 62999,
+    "enterprise_value_usd": 72484495217,
+    "ev_ebitda": 4.95,
+    "ev_per_1p_boe_usd": 13.15,
+    "ev_per_boed_usd": 58835,
     "exchange": "NYSE",
     "fcf_usd": 5955000000,
-    "fcf_yield_pct": 7.4,
+    "fcf_yield_pct": 7.9,
     "high_52w": 165.54,
     "hq_city": "Houston",
     "hq_coord": [
@@ -112,23 +112,23 @@
     "id": "eog",
     "is_private": false,
     "low_52w": 98.64,
-    "market_cap_usd": 80486898829,
+    "market_cap_usd": 75356495217,
     "name": "EOG Resources",
     "net_acreage_k": 4666,
     "net_debt_to_ebitda": -0.22,
     "net_debt_usd": -2872000000,
-    "pct_above_52w_low": 57.4,
+    "pct_above_52w_low": 47.3,
     "pct_gas": 34,
     "pct_liquids": 66,
-    "pct_off_52w_high": -6.2,
-    "pe_ttm": 10.02,
-    "price": 155.23500061035156,
+    "pct_off_52w_high": -12.2,
+    "pe_ttm": 9.38,
+    "price": 145.33999633789062,
     "price_currency": "USD",
     "production_kboed": 1232,
-    "realized_vol_1y_pct": 30.5,
+    "realized_vol_1y_pct": 30.7,
     "reserves_1p_mmboe": 5514,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": 46.3,
+    "return_1y_pct": 40.7,
     "revenue_usd": 24186000000,
     "roace_pct": 25.3,
     "rp_years": 12,
@@ -139,7 +139,7 @@
         "source": "sec-us-gaap"
       },
       "market": {
-        "as_of": "2026-11-16",
+        "as_of": "2026-11-23",
         "source": "yfinance"
       },
       "operational": {
@@ -148,7 +148,7 @@
         "source": "EOG FY2025 10-K + earnings"
       }
     },
-    "ytd_return_pct": 49.3
+    "ytd_return_pct": 39.8
   },
   "wikidata": {
     "founded": 1999,

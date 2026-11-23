@@ -28,7 +28,7 @@
       "source": null
     },
     "market": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-11-23",
       "source": "yfinance"
     },
     "operational": {
@@ -48,7 +48,7 @@
     "cfo_usd": null,
     "corp_breakeven_usd_bbl": null,
     "country": "CO",
-    "dividend_yield_pct": 4.21,
+    "dividend_yield_pct": 4.86,
     "ebitda_usd": null,
     "enterprise_value_usd": null,
     "ev_ebitda": null,
@@ -66,23 +66,23 @@
     "id": "ecopetrol",
     "is_private": false,
     "low_52w": 8.77,
-    "market_cap_usd": 30580541683,
+    "market_cap_usd": 27445394496,
     "name": "Ecopetrol",
     "net_acreage_k": null,
     "net_debt_to_ebitda": null,
     "net_debt_usd": null,
-    "pct_above_52w_low": 69.5,
+    "pct_above_52w_low": 52.2,
     "pct_gas": 17,
     "pct_liquids": 83,
-    "pct_off_52w_high": -18.5,
-    "pe_ttm": 6.67,
-    "price": 14.875,
+    "pct_off_52w_high": -26.9,
+    "pe_ttm": 5.99,
+    "price": 13.350000381469727,
     "price_currency": "USD",
     "production_kboed": 745,
-    "realized_vol_1y_pct": 40.0,
+    "realized_vol_1y_pct": 40.3,
     "reserves_1p_mmboe": 1944,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": 48.4,
+    "return_1y_pct": 46.0,
     "revenue_usd": null,
     "roace_pct": null,
     "rp_years": 7.8,
@@ -93,7 +93,7 @@
         "source": null
       },
       "market": {
-        "as_of": "2026-11-16",
+        "as_of": "2026-11-23",
         "source": "yfinance"
       },
       "operational": {
@@ -102,7 +102,7 @@
         "source": "Ecopetrol FY2025 reservas + producción"
       }
     },
-    "ytd_return_pct": 52.8
+    "ytd_return_pct": 37.1
   },
   "wikidata": {
     "employees": 9315,
