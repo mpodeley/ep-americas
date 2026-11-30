@@ -28,7 +28,7 @@
       "source": null
     },
     "market": {
-      "as_of": "2026-11-23",
+      "as_of": "2026-11-30",
       "source": "yfinance"
     },
     "operational": {
@@ -50,10 +50,10 @@
     "country": "BR",
     "dividend_yield_pct": 0.0,
     "ebitda_usd": null,
-    "enterprise_value_usd": 11166689784,
-    "ev_ebitda": 4.05,
-    "ev_per_1p_boe_usd": 13.77,
-    "ev_per_boed_usd": 105346,
+    "enterprise_value_usd": 12137706429,
+    "ev_ebitda": 4.13,
+    "ev_per_1p_boe_usd": 14.97,
+    "ev_per_boed_usd": 114507,
     "exchange": "B3",
     "fcf_usd": null,
     "fcf_yield_pct": null,
@@ -65,24 +65,24 @@
     ],
     "id": "prio",
     "is_private": false,
-    "low_52w": 37.21,
-    "market_cap_usd": 7771896332,
+    "low_52w": 37.56,
+    "market_cap_usd": 8963060047,
     "name": "PRIO",
     "net_acreage_k": null,
     "net_debt_to_ebitda": null,
     "net_debt_usd": null,
-    "pct_above_52w_low": 56.5,
+    "pct_above_52w_low": 67.9,
     "pct_gas": 0,
     "pct_liquids": 100,
-    "pct_off_52w_high": -21.1,
-    "pe_ttm": 7.63,
-    "price": 58.220001220703125,
+    "pct_off_52w_high": -14.6,
+    "pe_ttm": 8.26,
+    "price": 63.04999923706055,
     "price_currency": "BRL",
     "production_kboed": 106,
-    "realized_vol_1y_pct": 38.5,
+    "realized_vol_1y_pct": 38.6,
     "reserves_1p_mmboe": 811,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": 51.1,
+    "return_1y_pct": 67.9,
     "revenue_usd": null,
     "roace_pct": null,
     "rp_years": 20.9,
@@ -93,7 +93,7 @@
         "source": null
       },
       "market": {
-        "as_of": "2026-11-23",
+        "as_of": "2026-11-30",
         "source": "yfinance"
       },
       "operational": {
@@ -102,7 +102,7 @@
         "source": "PRIO FY2025 resultados + certificación D&M"
       }
     },
-    "ytd_return_pct": 39.4
+    "ytd_return_pct": 51.0
   },
   "wikidata": {
     "label": "Prionace glauca",

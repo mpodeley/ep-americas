@@ -74,7 +74,7 @@
       "source": "sec-us-gaap"
     },
     "market": {
-      "as_of": "2026-11-23",
+      "as_of": "2026-11-30",
       "source": "yfinance"
     },
     "operational": {
@@ -94,15 +94,15 @@
     "cfo_usd": 12308000000,
     "corp_breakeven_usd_bbl": null,
     "country": "US",
-    "dividend_yield_pct": 2.08,
+    "dividend_yield_pct": 2.07,
     "ebitda_usd": null,
-    "enterprise_value_usd": 71553327104,
-    "ev_ebitda": 4.87,
+    "enterprise_value_usd": 71823294464,
+    "ev_ebitda": 4.88,
     "ev_per_1p_boe_usd": null,
     "ev_per_boed_usd": null,
     "exchange": "NYSE",
     "fcf_usd": 6612000000,
-    "fcf_yield_pct": 12.5,
+    "fcf_yield_pct": 12.0,
     "high_52w": 65.63,
     "hq_city": "Houston",
     "hq_coord": [
@@ -112,23 +112,23 @@
     "id": "occidental",
     "is_private": false,
     "low_52w": 38.38,
-    "market_cap_usd": 52694453824,
+    "market_cap_usd": 55124198360,
     "name": "Occidental Petroleum",
     "net_acreage_k": null,
     "net_debt_to_ebitda": null,
     "net_debt_usd": null,
-    "pct_above_52w_low": 37.3,
+    "pct_above_52w_low": 43.6,
     "pct_gas": null,
     "pct_liquids": null,
-    "pct_off_52w_high": -19.7,
-    "pe_ttm": 11.74,
-    "price": 52.70000076293945,
+    "pct_off_52w_high": -16.0,
+    "pe_ttm": 12.28,
+    "price": 55.130001068115234,
     "price_currency": "USD",
     "production_kboed": null,
     "realized_vol_1y_pct": 35.9,
     "reserves_1p_mmboe": null,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": 29.7,
+    "return_1y_pct": 32.8,
     "revenue_usd": 23156000000,
     "roace_pct": null,
     "rp_years": null,
@@ -139,7 +139,7 @@
         "source": "sec-us-gaap"
       },
       "market": {
-        "as_of": "2026-11-23",
+        "as_of": "2026-11-30",
         "source": "yfinance"
       },
       "operational": {
@@ -148,7 +148,7 @@
         "source": null
       }
     },
-    "ytd_return_pct": 26.1
+    "ytd_return_pct": 31.9
   },
   "wikidata": {
     "founded": 1920,
