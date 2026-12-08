@@ -1,7 +1,7 @@
 {
   "data": [
     {
-      "beta": 0.48,
+      "beta": 0.52,
       "cagr_cfo_3y_pct": 11.6,
       "cagr_revenue_3y_pct": 17.3,
       "canonical_ticker": "AR",
@@ -29,23 +29,23 @@
       "id": "antero",
       "is_private": false,
       "low_52w": 31.38,
-      "market_cap_usd": 11489957713,
+      "market_cap_usd": 11112180574,
       "name": "Antero Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 19.2,
+      "pct_above_52w_low": 15.3,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -17.1,
-      "pe_ttm": 8.39,
-      "price": 37.40999984741211,
+      "pct_off_52w_high": -19.9,
+      "pe_ttm": 8.17,
+      "price": 36.18000030517578,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 37.3,
+      "realized_vol_1y_pct": 37.2,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 4.6,
+      "return_1y_pct": -3.0,
       "revenue_usd": 4681972000,
       "roace_pct": 3.4,
       "rp_years": null,
@@ -56,7 +56,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -65,10 +65,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 9.4
+      "ytd_return_pct": 5.8
     },
     {
-      "beta": 0.28,
+      "beta": 0.32,
       "cagr_cfo_3y_pct": 2.2,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "APA",
@@ -78,10 +78,10 @@
       "cfo_usd": 3129000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.17,
+      "dividend_yield_pct": 2.2,
       "ebitda_usd": 5236000000,
-      "enterprise_value_usd": 19755352064,
-      "ev_ebitda": 3.1,
+      "enterprise_value_usd": 19506892800,
+      "ev_ebitda": 3.06,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NASDAQ",
@@ -96,23 +96,23 @@
       "id": "apa",
       "is_private": false,
       "low_52w": 22.74,
-      "market_cap_usd": 15703308508,
+      "market_cap_usd": 14897493583,
       "name": "APA Corporation",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 105.7,
+      "pct_above_52w_low": 95.1,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -11.5,
-      "pe_ttm": 7.6,
-      "price": 46.77000045776367,
+      "pct_off_52w_high": -16.0,
+      "pe_ttm": 7.21,
+      "price": 44.369998931884766,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 44.8,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 90.3,
+      "return_1y_pct": 74.6,
       "revenue_usd": null,
       "roace_pct": 32.1,
       "rp_years": null,
@@ -123,7 +123,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -132,7 +132,7 @@
           "source": null
         }
       },
-      "ytd_return_pct": 89.7
+      "ytd_return_pct": 80.0
     },
     {
       "beta": 0.11,
@@ -147,7 +147,7 @@
       "country": "CA",
       "dividend_yield_pct": 2.48,
       "ebitda_usd": null,
-      "enterprise_value_usd": 15817059961,
+      "enterprise_value_usd": 15851694875,
       "ev_ebitda": 6.27,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
@@ -163,7 +163,7 @@
       "id": "arc-resources",
       "is_private": false,
       "low_52w": 22.51,
-      "market_cap_usd": 13437807791,
+      "market_cap_usd": 13467232812,
       "name": "ARC Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
@@ -190,7 +190,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -202,7 +202,7 @@
       "ytd_return_pct": 32.3
     },
     {
-      "beta": 0.74,
+      "beta": 0.83,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "BTE",
@@ -212,10 +212,10 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CA",
-      "dividend_yield_pct": 1.61,
+      "dividend_yield_pct": 1.58,
       "ebitda_usd": null,
       "enterprise_value_usd": null,
-      "ev_ebitda": 2.48,
+      "ev_ebitda": 2.54,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
@@ -230,20 +230,20 @@
       "id": "baytex",
       "is_private": false,
       "low_52w": 2.98,
-      "market_cap_usd": 2707552155,
+      "market_cap_usd": 2667040032,
       "name": "Baytex Energy",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 34.6,
+      "pct_above_52w_low": 32.6,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -27.5,
+      "pct_off_52w_high": -28.6,
       "pe_ttm": null,
-      "price": 4.010000228881836,
+      "price": 3.950000047683716,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 42.6,
+      "realized_vol_1y_pct": 42.4,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
       "return_1y_pct": 25.9,
@@ -257,7 +257,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -266,10 +266,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 22.8
+      "ytd_return_pct": 21.0
     },
     {
-      "beta": -0.26,
+      "beta": -0.2,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "BRAV3",
@@ -279,10 +279,10 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "BR",
-      "dividend_yield_pct": 92.0,
+      "dividend_yield_pct": 1.05,
       "ebitda_usd": null,
-      "enterprise_value_usd": 3720163438,
-      "ev_ebitda": 4.52,
+      "enterprise_value_usd": 3502992173,
+      "ev_ebitda": 4.35,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "B3",
@@ -296,24 +296,24 @@
       ],
       "id": "brava",
       "is_private": false,
-      "low_52w": 11.92,
-      "market_cap_usd": 1092846290,
+      "low_52w": 11.76,
+      "market_cap_usd": 980816813,
       "name": "Brava Energia",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 9.9,
+      "pct_above_52w_low": 2.1,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -39.6,
+      "pct_off_52w_high": -44.6,
       "pe_ttm": null,
-      "price": 13.100000381469727,
+      "price": 12.010000228881836,
       "price_currency": "BRL",
       "production_kboed": null,
-      "realized_vol_1y_pct": 42.5,
+      "realized_vol_1y_pct": 43.2,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": -3.4,
+      "return_1y_pct": -10.9,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": null,
@@ -324,7 +324,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -333,10 +333,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": -20.9
+      "ytd_return_pct": -27.5
     },
     {
-      "beta": 0.55,
+      "beta": 0.6,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "CVE",
@@ -346,10 +346,10 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CA",
-      "dividend_yield_pct": 2.26,
+      "dividend_yield_pct": 2.18,
       "ebitda_usd": null,
       "enterprise_value_usd": null,
-      "ev_ebitda": 3.22,
+      "ev_ebitda": 3.32,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
@@ -364,23 +364,23 @@
       "id": "cenovus",
       "is_private": false,
       "low_52w": 15.59,
-      "market_cap_usd": 50297776104,
+      "market_cap_usd": 51345499378,
       "name": "Cenovus Energy",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 78.5,
+      "pct_above_52w_low": 79.1,
       "pct_gas": 17,
       "pct_liquids": 83,
-      "pct_off_52w_high": -18.0,
-      "pe_ttm": 8.21,
-      "price": 27.829999923706055,
+      "pct_off_52w_high": -17.7,
+      "pe_ttm": 8.24,
+      "price": 27.920000076293945,
       "price_currency": "USD",
       "production_kboed": 834,
-      "realized_vol_1y_pct": 37.7,
+      "realized_vol_1y_pct": 37.5,
       "reserves_1p_mmboe": 6100,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 58.3,
+      "return_1y_pct": 58.2,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": 20.0,
@@ -391,7 +391,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -400,10 +400,10 @@
           "source": "Cenovus Q4 & Full-Year 2025 results"
         }
       },
-      "ytd_return_pct": 61.4
+      "ytd_return_pct": 61.9
     },
     {
-      "beta": 0.45,
+      "beta": 0.49,
       "cagr_cfo_3y_pct": 2.2,
       "cagr_revenue_3y_pct": -0.6,
       "canonical_ticker": "CVX",
@@ -415,7 +415,7 @@
       "country": "US",
       "dividend_yield_pct": 3.35,
       "ebitda_usd": null,
-      "enterprise_value_usd": 440923848704,
+      "enterprise_value_usd": 440650661888,
       "ev_ebitda": 7.59,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
@@ -431,7 +431,7 @@
       "id": "chevron",
       "is_private": false,
       "low_52w": 141.59,
-      "market_cap_usd": 413646279614,
+      "market_cap_usd": 413704814842,
       "name": "Chevron",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
@@ -440,14 +440,14 @@
       "pct_gas": null,
       "pct_liquids": null,
       "pct_off_52w_high": -9.2,
-      "pe_ttm": 15.56,
-      "price": 211.99000549316406,
+      "pe_ttm": 15.81,
+      "price": 212.02000427246094,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 24.9,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 44.0,
+      "return_1y_pct": 47.8,
       "revenue_usd": 200949000000,
       "roace_pct": null,
       "rp_years": null,
@@ -458,7 +458,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -467,10 +467,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 40.9
+      "ytd_return_pct": 41.0
     },
     {
-      "beta": 0.35,
+      "beta": 0.4,
       "cagr_cfo_3y_pct": 50.1,
       "cagr_revenue_3y_pct": 27.7,
       "canonical_ticker": "CHRD",
@@ -480,10 +480,10 @@
       "cfo_usd": 1819851000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 3.88,
+      "dividend_yield_pct": 4.08,
       "ebitda_usd": 1871744000,
-      "enterprise_value_usd": 8047073754,
-      "ev_ebitda": 2.85,
+      "enterprise_value_usd": 7538642153,
+      "ev_ebitda": 2.71,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NASDAQ",
@@ -498,23 +498,23 @@
       "id": "chord",
       "is_private": false,
       "low_52w": 85.29,
-      "market_cap_usd": 7241423754,
+      "market_cap_usd": 6732992153,
       "name": "Chord Energy",
       "net_acreage_k": null,
       "net_debt_to_ebitda": 0.43,
       "net_debt_usd": 805650000,
-      "pct_above_52w_low": 59.6,
+      "pct_above_52w_low": 48.4,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -13.1,
-      "pe_ttm": 8.55,
-      "price": 136.16000366210938,
+      "pct_off_52w_high": -19.2,
+      "pe_ttm": 8.06,
+      "price": 126.5999984741211,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 40.9,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 49.1,
+      "return_1y_pct": 35.1,
       "revenue_usd": 3896641000,
       "roace_pct": 14.9,
       "rp_years": null,
@@ -525,7 +525,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -534,7 +534,7 @@
           "source": null
         }
       },
-      "ytd_return_pct": 49.3
+      "ytd_return_pct": 38.8
     },
     {
       "beta": null,
@@ -604,7 +604,7 @@
       "ytd_return_pct": null
     },
     {
-      "beta": 0.91,
+      "beta": 0.96,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "CNQ",
@@ -614,10 +614,10 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CA",
-      "dividend_yield_pct": 3.8,
+      "dividend_yield_pct": 3.72,
       "ebitda_usd": null,
       "enterprise_value_usd": null,
-      "ev_ebitda": 4.88,
+      "ev_ebitda": 4.96,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
@@ -632,23 +632,23 @@
       "id": "cnrl",
       "is_private": false,
       "low_52w": 29.73,
-      "market_cap_usd": 95325489511,
+      "market_cap_usd": 95651110000,
       "name": "Canadian Natural Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 57.6,
+      "pct_above_52w_low": 58.1,
       "pct_gas": 27,
       "pct_liquids": 73,
-      "pct_off_52w_high": -16.5,
-      "pe_ttm": 9.46,
-      "price": 46.84000015258789,
+      "pct_off_52w_high": -16.2,
+      "pe_ttm": 9.63,
+      "price": 47.0,
       "price_currency": "USD",
       "production_kboed": 1571,
-      "realized_vol_1y_pct": 32.8,
+      "realized_vol_1y_pct": 32.7,
       "reserves_1p_mmboe": 15910,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 41.6,
+      "return_1y_pct": 42.0,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": 31,
@@ -659,7 +659,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -668,10 +668,10 @@
           "source": "Canadian Natural Q4 & Year-End 2025 results"
         }
       },
-      "ytd_return_pct": 40.4
+      "ytd_return_pct": 40.9
     },
     {
-      "beta": 0.5,
+      "beta": 0.55,
       "cagr_cfo_3y_pct": 13.3,
       "cagr_revenue_3y_pct": 8.2,
       "canonical_ticker": "CRK",
@@ -683,14 +683,14 @@
       "country": "US",
       "dividend_yield_pct": 0.0,
       "ebitda_usd": 834505000,
-      "enterprise_value_usd": 6621334045,
-      "ev_ebitda": 6.87,
+      "enterprise_value_usd": 6398187603,
+      "ev_ebitda": 6.76,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
       "fcf_usd": -408240000,
-      "fcf_yield_pct": -11.1,
-      "high_52w": 27.37,
+      "fcf_yield_pct": -11.8,
+      "high_52w": 24.8,
       "hq_city": "Frisco",
       "hq_coord": [
         33.1507,
@@ -699,23 +699,23 @@
       "id": "comstock",
       "is_private": false,
       "low_52w": 11.41,
-      "market_cap_usd": 3676043045,
+      "market_cap_usd": 3452896603,
       "name": "Comstock Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": 3.53,
       "net_debt_usd": 2945291000,
-      "pct_above_52w_low": 9.7,
+      "pct_above_52w_low": 3.1,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -54.3,
-      "pe_ttm": 8.18,
-      "price": 12.520000457763672,
+      "pct_off_52w_high": -52.6,
+      "pe_ttm": 7.54,
+      "price": 11.760000228881836,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 55.8,
+      "realized_vol_1y_pct": 55.0,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": -52.7,
+      "return_1y_pct": -52.6,
       "revenue_usd": null,
       "roace_pct": 4.0,
       "rp_years": null,
@@ -726,7 +726,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -735,10 +735,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": -46.9
+      "ytd_return_pct": -50.1
     },
     {
-      "beta": 0.16,
+      "beta": 0.2,
       "cagr_cfo_3y_pct": -1.3,
       "cagr_revenue_3y_pct": -0.9,
       "canonical_ticker": "COP",
@@ -748,10 +748,10 @@
       "cfo_usd": 19965000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.72,
+      "dividend_yield_pct": 2.71,
       "ebitda_usd": null,
-      "enterprise_value_usd": 175076442112,
-      "ev_ebitda": 5.87,
+      "enterprise_value_usd": 174142390272,
+      "ev_ebitda": 5.84,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
@@ -765,24 +765,24 @@
       ],
       "id": "conocophillips",
       "is_private": false,
-      "low_52w": 86.79,
-      "market_cap_usd": 163729753642,
+      "low_52w": 88.23,
+      "market_cap_usd": 160809384608,
       "name": "ConocoPhillips",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 59.6,
+      "pct_above_52w_low": 54.2,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -9.5,
-      "pe_ttm": 14.59,
-      "price": 138.47999572753906,
+      "pct_off_52w_high": -11.1,
+      "pe_ttm": 14.33,
+      "price": 136.00999450683594,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 31.8,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 57.8,
+      "return_1y_pct": 50.6,
       "revenue_usd": 56141000000,
       "roace_pct": null,
       "rp_years": null,
@@ -793,7 +793,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -802,10 +802,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 47.3
+      "ytd_return_pct": 44.7
     },
     {
-      "beta": 0.48,
+      "beta": 0.53,
       "cagr_cfo_3y_pct": -0.1,
       "cagr_revenue_3y_pct": 2.7,
       "canonical_ticker": "DVN",
@@ -815,12 +815,12 @@
       "cfo_usd": 6544000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.99,
+      "dividend_yield_pct": 2.94,
       "ebitda_usd": null,
-      "enterprise_value_usd": 57612649986,
-      "ev_ebitda": 5.85,
-      "ev_per_1p_boe_usd": 23.73,
-      "ev_per_boed_usd": 68424,
+      "enterprise_value_usd": 56906028331,
+      "ev_ebitda": 5.9,
+      "ev_per_1p_boe_usd": 23.44,
+      "ev_per_boed_usd": 67584,
       "exchange": "NYSE",
       "fcf_usd": null,
       "fcf_yield_pct": null,
@@ -833,23 +833,23 @@
       "id": "devon",
       "is_private": false,
       "low_52w": 33.83,
-      "market_cap_usd": 50067649986,
+      "market_cap_usd": 49361028331,
       "name": "Devon Energy",
       "net_acreage_k": 2369,
       "net_debt_to_ebitda": null,
       "net_debt_usd": 7545000000,
-      "pct_above_52w_low": 29.9,
+      "pct_above_52w_low": 28.0,
       "pct_gas": 27,
       "pct_liquids": 73,
-      "pct_off_52w_high": -15.8,
-      "pe_ttm": 10.31,
-      "price": 43.93000030517578,
+      "pct_off_52w_high": -17.0,
+      "pe_ttm": 10.17,
+      "price": 43.310001373291016,
       "price_currency": "USD",
       "production_kboed": 842,
-      "realized_vol_1y_pct": 36.6,
+      "realized_vol_1y_pct": 36.7,
       "reserves_1p_mmboe": 2428,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 19.0,
+      "return_1y_pct": 18.2,
       "revenue_usd": 15258000000,
       "roace_pct": null,
       "rp_years": 8,
@@ -860,7 +860,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -869,10 +869,10 @@
           "source": "Devon FY2025 10-K + Q4/FY earnings"
         }
       },
-      "ytd_return_pct": 18.2
+      "ytd_return_pct": 16.5
     },
     {
-      "beta": 0.47,
+      "beta": 0.51,
       "cagr_cfo_3y_pct": 37.2,
       "cagr_revenue_3y_pct": 38.2,
       "canonical_ticker": "FANG",
@@ -884,10 +884,10 @@
       "country": "US",
       "dividend_yield_pct": 2.59,
       "ebitda_usd": 6316000000,
-      "enterprise_value_usd": 62968216125,
-      "ev_ebitda": 5.46,
-      "ev_per_1p_boe_usd": 17.4,
-      "ev_per_boed_usd": 68369,
+      "enterprise_value_usd": 62211669402,
+      "ev_ebitda": 5.41,
+      "ev_per_1p_boe_usd": 17.2,
+      "ev_per_boed_usd": 67548,
       "exchange": "NASDAQ",
       "fcf_usd": null,
       "fcf_yield_pct": null,
@@ -900,23 +900,23 @@
       "id": "diamondback",
       "is_private": false,
       "low_52w": 137.19,
-      "market_cap_usd": 51054216125,
+      "market_cap_usd": 50297669402,
       "name": "Diamondback Energy",
       "net_acreage_k": 869,
       "net_debt_to_ebitda": 1.89,
       "net_debt_usd": 11914000000,
-      "pct_above_52w_low": 33.3,
+      "pct_above_52w_low": 31.3,
       "pct_gas": 22,
       "pct_liquids": 78,
-      "pct_off_52w_high": -13.2,
-      "pe_ttm": 24.61,
-      "price": 182.8800048828125,
+      "pct_off_52w_high": -14.5,
+      "pe_ttm": 24.25,
+      "price": 180.1699981689453,
       "price_currency": "USD",
       "production_kboed": 921,
-      "realized_vol_1y_pct": 33.8,
+      "realized_vol_1y_pct": 34.0,
       "reserves_1p_mmboe": 3618,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 19.9,
+      "return_1y_pct": 17.1,
       "revenue_usd": 8412000000,
       "roace_pct": 10.2,
       "rp_years": 11,
@@ -927,7 +927,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -936,10 +936,10 @@
           "source": "Diamondback FY2025 results + 10-K"
         }
       },
-      "ytd_return_pct": 22.9
+      "ytd_return_pct": 21.1
     },
     {
-      "beta": -0.08,
+      "beta": -0.05,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "EC",
@@ -949,7 +949,7 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CO",
-      "dividend_yield_pct": 4.82,
+      "dividend_yield_pct": 5.07,
       "ebitda_usd": null,
       "enterprise_value_usd": null,
       "ev_ebitda": null,
@@ -967,23 +967,23 @@
       "id": "ecopetrol",
       "is_private": false,
       "low_52w": 8.77,
-      "market_cap_usd": 27897676727,
+      "market_cap_usd": 25718493005,
       "name": "Ecopetrol",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 54.7,
+      "pct_above_52w_low": 42.6,
       "pct_gas": 17,
       "pct_liquids": 83,
-      "pct_off_52w_high": -25.7,
-      "pe_ttm": 6.03,
-      "price": 13.569999694824219,
+      "pct_off_52w_high": -31.5,
+      "pe_ttm": 5.61,
+      "price": 12.510000228881836,
       "price_currency": "USD",
       "production_kboed": 745,
-      "realized_vol_1y_pct": 40.5,
+      "realized_vol_1y_pct": 41.0,
       "reserves_1p_mmboe": 1944,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 43.2,
+      "return_1y_pct": 31.8,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": 7.8,
@@ -994,7 +994,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1003,10 +1003,10 @@
           "source": "Ecopetrol FY2025 reservas + producción"
         }
       },
-      "ytd_return_pct": 39.4
+      "ytd_return_pct": 28.5
     },
     {
-      "beta": 0.27,
+      "beta": 0.3,
       "cagr_cfo_3y_pct": 8.9,
       "cagr_revenue_3y_pct": 11.5,
       "canonical_ticker": "EOG",
@@ -1016,15 +1016,15 @@
       "cfo_usd": 11340000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.96,
+      "dividend_yield_pct": 2.94,
       "ebitda_usd": 13095000000,
-      "enterprise_value_usd": 75688731836,
-      "ev_ebitda": 4.96,
-      "ev_per_1p_boe_usd": 13.73,
-      "ev_per_boed_usd": 61436,
+      "enterprise_value_usd": 74698425069,
+      "ev_ebitda": 5.0,
+      "ev_per_1p_boe_usd": 13.55,
+      "ev_per_boed_usd": 60632,
       "exchange": "NYSE",
       "fcf_usd": 5955000000,
-      "fcf_yield_pct": 7.6,
+      "fcf_yield_pct": 7.7,
       "high_52w": 165.54,
       "hq_city": "Houston",
       "hq_coord": [
@@ -1034,23 +1034,23 @@
       "id": "eog",
       "is_private": false,
       "low_52w": 98.64,
-      "market_cap_usd": 78560731836,
+      "market_cap_usd": 77570425069,
       "name": "EOG Resources",
       "net_acreage_k": 4666,
       "net_debt_to_ebitda": -0.22,
       "net_debt_usd": -2872000000,
-      "pct_above_52w_low": 53.6,
+      "pct_above_52w_low": 51.7,
       "pct_gas": 34,
       "pct_liquids": 66,
-      "pct_off_52w_high": -8.5,
-      "pe_ttm": 9.78,
-      "price": 151.52000427246094,
+      "pct_off_52w_high": -9.6,
+      "pe_ttm": 9.66,
+      "price": 149.61000061035156,
       "price_currency": "USD",
       "production_kboed": 1232,
-      "realized_vol_1y_pct": 30.7,
+      "realized_vol_1y_pct": 30.6,
       "reserves_1p_mmboe": 5514,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 42.5,
+      "return_1y_pct": 39.5,
       "revenue_usd": 24186000000,
       "roace_pct": 25.3,
       "rp_years": 12,
@@ -1061,7 +1061,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1070,10 +1070,10 @@
           "source": "EOG FY2025 10-K + earnings"
         }
       },
-      "ytd_return_pct": 45.7
+      "ytd_return_pct": 43.9
     },
     {
-      "beta": 0.67,
+      "beta": 0.69,
       "cagr_cfo_3y_pct": 13.4,
       "cagr_revenue_3y_pct": 25.8,
       "canonical_ticker": "EQT",
@@ -1083,15 +1083,15 @@
       "cfo_usd": 3178850000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 1.31,
+      "dividend_yield_pct": 1.35,
       "ebitda_usd": 4046553000,
-      "enterprise_value_usd": 41323599812,
-      "ev_ebitda": 6.24,
+      "enterprise_value_usd": 40222631482,
+      "ev_ebitda": 6.08,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
       "fcf_usd": 1159813000,
-      "fcf_yield_pct": 3.6,
+      "fcf_yield_pct": 3.7,
       "high_52w": 67.32,
       "hq_city": "Pittsburgh",
       "hq_coord": [
@@ -1101,23 +1101,23 @@
       "id": "eqt",
       "is_private": false,
       "low_52w": 48.41,
-      "market_cap_usd": 32522315812,
+      "market_cap_usd": 31421347482,
       "name": "EQT Corporation",
       "net_acreage_k": null,
       "net_debt_to_ebitda": 2.18,
       "net_debt_usd": 8801284000,
-      "pct_above_52w_low": 7.4,
+      "pct_above_52w_low": 3.8,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -22.8,
-      "pe_ttm": 12.23,
-      "price": 51.9900016784668,
+      "pct_off_52w_high": -25.4,
+      "pe_ttm": 11.9,
+      "price": 50.22999954223633,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 30.0,
+      "realized_vol_1y_pct": 29.5,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": -13.1,
+      "return_1y_pct": -13.3,
       "revenue_usd": 6908923000,
       "roace_pct": 10.7,
       "rp_years": null,
@@ -1128,7 +1128,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1137,10 +1137,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": -1.6
+      "ytd_return_pct": -4.9
     },
     {
-      "beta": 0.37,
+      "beta": 0.38,
       "cagr_cfo_3y_pct": -4.5,
       "cagr_revenue_3y_pct": 0.7,
       "canonical_ticker": "EXE",
@@ -1150,16 +1150,16 @@
       "cfo_usd": 2380000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.63,
+      "dividend_yield_pct": 2.72,
       "ebitda_usd": 4669000000,
-      "enterprise_value_usd": 24256788444,
-      "ev_ebitda": 3.7,
+      "enterprise_value_usd": 23506177063,
+      "ev_ebitda": 3.6,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NASDAQ",
       "fcf_usd": 551000000,
-      "fcf_yield_pct": 2.7,
-      "high_52w": 119.98,
+      "fcf_yield_pct": 2.9,
+      "high_52w": 116.25,
       "hq_city": "Oklahoma City",
       "hq_coord": [
         35.4676,
@@ -1168,23 +1168,23 @@
       "id": "expand-energy",
       "is_private": false,
       "low_52w": 80.79,
-      "market_cap_usd": 20044788444,
+      "market_cap_usd": 19294177063,
       "name": "Expand Energy",
       "net_acreage_k": null,
       "net_debt_to_ebitda": 0.9,
       "net_debt_usd": 4212000000,
-      "pct_above_52w_low": 7.4,
+      "pct_above_52w_low": 3.4,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -27.7,
-      "pe_ttm": 7.49,
-      "price": 86.79000091552734,
+      "pct_off_52w_high": -28.1,
+      "pe_ttm": 7.21,
+      "price": 83.54000091552734,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 30.2,
+      "realized_vol_1y_pct": 29.7,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": -26.9,
+      "return_1y_pct": -28.1,
       "revenue_usd": 8721000000,
       "roace_pct": 16.6,
       "rp_years": null,
@@ -1195,7 +1195,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1204,10 +1204,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": -19.0
+      "ytd_return_pct": -22.0
     },
     {
-      "beta": 0.14,
+      "beta": 0.19,
       "cagr_cfo_3y_pct": 0.4,
       "cagr_revenue_3y_pct": 1.0,
       "canonical_ticker": "XOM",
@@ -1217,10 +1217,10 @@
       "cfo_usd": 55369000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.67,
+      "dividend_yield_pct": 2.64,
       "ebitda_usd": null,
-      "enterprise_value_usd": 682237820928,
-      "ev_ebitda": 8.75,
+      "enterprise_value_usd": 690273910784,
+      "ev_ebitda": 8.85,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
@@ -1235,23 +1235,23 @@
       "id": "exxonmobil",
       "is_private": false,
       "low_52w": 111.72,
-      "market_cap_usd": 658794424706,
+      "market_cap_usd": 661445894397,
       "name": "ExxonMobil",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 44.6,
+      "pct_above_52w_low": 45.1,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -13.2,
-      "pe_ttm": 16.4,
-      "price": 161.5,
+      "pct_off_52w_high": -12.9,
+      "pe_ttm": 16.68,
+      "price": 162.14999389648438,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 27.5,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 42.1,
+      "return_1y_pct": 43.5,
       "revenue_usd": 344582000000,
       "roace_pct": null,
       "rp_years": null,
@@ -1262,7 +1262,7 @@
           "source": "cache"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1271,7 +1271,7 @@
           "source": null
         }
       },
-      "ytd_return_pct": 35.2
+      "ytd_return_pct": 35.7
     },
     {
       "beta": null,
@@ -1284,15 +1284,15 @@
       "cfo_usd": 300938000,
       "corp_breakeven_usd_bbl": null,
       "country": "CO",
-      "dividend_yield_pct": 1.04,
+      "dividend_yield_pct": 1.03,
       "ebitda_usd": null,
-      "enterprise_value_usd": 1319194911,
+      "enterprise_value_usd": 1305277316,
       "ev_ebitda": null,
-      "ev_per_1p_boe_usd": 19.12,
-      "ev_per_boed_usd": 47114,
+      "ev_per_1p_boe_usd": 18.92,
+      "ev_per_boed_usd": 46617,
       "exchange": "NYSE",
       "fcf_usd": 101898000,
-      "fcf_yield_pct": 10.7,
+      "fcf_yield_pct": 10.8,
       "high_52w": 11.97,
       "hq_city": "Bogotá",
       "hq_coord": [
@@ -1302,20 +1302,20 @@
       "id": "geopark",
       "is_private": false,
       "low_52w": 6.95,
-      "market_cap_usd": 956030911,
+      "market_cap_usd": 942113316,
       "name": "GeoPark",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": 363164000,
-      "pct_above_52w_low": 28.5,
+      "pct_above_52w_low": 26.6,
       "pct_gas": 2,
       "pct_liquids": 98,
-      "pct_off_52w_high": -25.4,
-      "pe_ttm": 7.2,
-      "price": 8.930000305175781,
+      "pct_off_52w_high": -26.5,
+      "pe_ttm": 7.04,
+      "price": 8.800000190734863,
       "price_currency": "USD",
       "production_kboed": 28,
-      "realized_vol_1y_pct": 48.9,
+      "realized_vol_1y_pct": 48.8,
       "reserves_1p_mmboe": 69,
       "reserves_2p_mmboe": null,
       "return_1y_pct": 8.9,
@@ -1329,7 +1329,7 @@
           "source": "sec-ifrs-full"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1338,10 +1338,10 @@
           "source": "GeoPark 4Q & FY2025 + reservas certificadas"
         }
       },
-      "ytd_return_pct": 23.5
+      "ytd_return_pct": 21.7
     },
     {
-      "beta": 0.21,
+      "beta": 0.28,
       "cagr_cfo_3y_pct": 0.9,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "GTE",
@@ -1369,23 +1369,23 @@
       "id": "gran-tierra",
       "is_private": false,
       "low_52w": 3.76,
-      "market_cap_usd": 330112294,
+      "market_cap_usd": 323389765,
       "name": "Gran Tierra Energy",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 148.1,
+      "pct_above_52w_low": 143.1,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -20.5,
+      "pct_off_52w_high": -22.1,
       "pe_ttm": null,
-      "price": 9.329999923706055,
+      "price": 9.140000343322754,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 73.5,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 102.4,
+      "return_1y_pct": 94.1,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": null,
@@ -1396,7 +1396,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1405,10 +1405,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 120.6
+      "ytd_return_pct": 116.1
     },
     {
-      "beta": 0.92,
+      "beta": 0.96,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "IMO",
@@ -1418,16 +1418,16 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CA",
-      "dividend_yield_pct": 2.07,
+      "dividend_yield_pct": 1.99,
       "ebitda_usd": null,
       "enterprise_value_usd": null,
-      "ev_ebitda": 5.56,
+      "ev_ebitda": 5.75,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE American",
       "fcf_usd": null,
       "fcf_yield_pct": null,
-      "high_52w": 138.1,
+      "high_52w": 137.43,
       "hq_city": "Calgary",
       "hq_coord": [
         51.0447,
@@ -1435,24 +1435,24 @@
       ],
       "id": "imperial-oil",
       "is_private": false,
-      "low_52w": 82.46,
-      "market_cap_usd": 57391912669,
+      "low_52w": 82.06,
+      "market_cap_usd": 57684561279,
       "name": "Imperial Oil",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 47.4,
+      "pct_above_52w_low": 48.9,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -12.0,
-      "pe_ttm": 13.29,
-      "price": 121.58999633789062,
+      "pct_off_52w_high": -11.1,
+      "pe_ttm": 13.49,
+      "price": 122.20999908447266,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 30.9,
+      "realized_vol_1y_pct": 30.5,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 26.4,
+      "return_1y_pct": 37.6,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": null,
@@ -1463,7 +1463,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1472,10 +1472,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 38.6
+      "ytd_return_pct": 39.9
     },
     {
-      "beta": 0.92,
+      "beta": 0.97,
       "cagr_cfo_3y_pct": 38.4,
       "cagr_revenue_3y_pct": 38.0,
       "canonical_ticker": "MTDR",
@@ -1485,15 +1485,15 @@
       "cfo_usd": 1867828000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 3.65,
+      "dividend_yield_pct": 3.53,
       "ebitda_usd": 1926010000,
-      "enterprise_value_usd": 9358661563,
-      "ev_ebitda": 4.57,
+      "enterprise_value_usd": 9289362640,
+      "ev_ebitda": 4.64,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
       "fcf_usd": -1360431000,
-      "fcf_yield_pct": -22.4,
+      "fcf_yield_pct": -22.6,
       "high_52w": 63.95,
       "hq_city": "Dallas",
       "hq_coord": [
@@ -1503,23 +1503,23 @@
       "id": "matador",
       "is_private": false,
       "low_52w": 38.71,
-      "market_cap_usd": 6085915563,
+      "market_cap_usd": 6016616640,
       "name": "Matador Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": 1.7,
       "net_debt_usd": 3272746000,
-      "pct_above_52w_low": 27.1,
+      "pct_above_52w_low": 25.6,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -23.1,
-      "pe_ttm": 8.49,
-      "price": 49.18000030517578,
+      "pct_off_52w_high": -24.0,
+      "pe_ttm": 8.4,
+      "price": 48.619998931884766,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 43.1,
+      "realized_vol_1y_pct": 43.3,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 16.6,
+      "return_1y_pct": 12.9,
       "revenue_usd": 2806785000,
       "roace_pct": 20.8,
       "rp_years": null,
@@ -1530,7 +1530,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1539,10 +1539,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 17.0
+      "ytd_return_pct": 15.6
     },
     {
-      "beta": 0.15,
+      "beta": 0.2,
       "cagr_cfo_3y_pct": 3.8,
       "cagr_revenue_3y_pct": 5.8,
       "canonical_ticker": "OXY",
@@ -1552,15 +1552,15 @@
       "cfo_usd": 12308000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.07,
+      "dividend_yield_pct": 2.05,
       "ebitda_usd": null,
-      "enterprise_value_usd": 71823294464,
-      "ev_ebitda": 4.88,
+      "enterprise_value_usd": 72213258240,
+      "ev_ebitda": 4.91,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
       "fcf_usd": 6612000000,
-      "fcf_yield_pct": 12.0,
+      "fcf_yield_pct": 12.1,
       "high_52w": 65.63,
       "hq_city": "Houston",
       "hq_coord": [
@@ -1570,23 +1570,23 @@
       "id": "occidental",
       "is_private": false,
       "low_52w": 38.38,
-      "market_cap_usd": 55124198360,
+      "market_cap_usd": 54554258660,
       "name": "Occidental Petroleum",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 43.6,
+      "pct_above_52w_low": 42.2,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -16.0,
-      "pe_ttm": 12.28,
-      "price": 55.130001068115234,
+      "pct_off_52w_high": -16.9,
+      "pe_ttm": 12.15,
+      "price": 54.560001373291016,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 35.9,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 32.8,
+      "return_1y_pct": 34.5,
       "revenue_usd": 23156000000,
       "roace_pct": null,
       "rp_years": null,
@@ -1597,7 +1597,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1606,10 +1606,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 31.9
+      "ytd_return_pct": 30.5
     },
     {
-      "beta": 0.56,
+      "beta": 0.61,
       "cagr_cfo_3y_pct": 25.8,
       "cagr_revenue_3y_pct": 16.1,
       "canonical_ticker": "OVV",
@@ -1619,15 +1619,15 @@
       "cfo_usd": 4167000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 1.94,
+      "dividend_yield_pct": 1.93,
       "ebitda_usd": 4689000000,
-      "enterprise_value_usd": 21605253938,
+      "enterprise_value_usd": 21360729641,
       "ev_ebitda": 4.01,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
       "fcf_usd": 1423000000,
-      "fcf_yield_pct": 8.5,
+      "fcf_yield_pct": 8.6,
       "high_52w": 72.62,
       "hq_city": "Denver",
       "hq_coord": [
@@ -1637,23 +1637,23 @@
       "id": "ovintiv",
       "is_private": false,
       "low_52w": 36.42,
-      "market_cap_usd": 16794253938,
+      "market_cap_usd": 16549729641,
       "name": "Ovintiv",
       "net_acreage_k": null,
       "net_debt_to_ebitda": 1.03,
       "net_debt_usd": 4811000000,
-      "pct_above_52w_low": 71.6,
+      "pct_above_52w_low": 69.1,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -13.9,
-      "pe_ttm": 12.33,
-      "price": 62.5,
+      "pct_off_52w_high": -15.2,
+      "pe_ttm": 12.29,
+      "price": 61.59000015258789,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 36.6,
+      "realized_vol_1y_pct": 36.5,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 53.8,
+      "return_1y_pct": 50.6,
       "revenue_usd": 10883000000,
       "roace_pct": 17.0,
       "rp_years": null,
@@ -1664,7 +1664,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1673,10 +1673,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 56.7
+      "ytd_return_pct": 54.5
     },
     {
-      "beta": -0.21,
+      "beta": -0.18,
       "cagr_cfo_3y_pct": 7.1,
       "cagr_revenue_3y_pct": -3.4,
       "canonical_ticker": "PAM",
@@ -1688,14 +1688,14 @@
       "country": "AR",
       "dividend_yield_pct": 0.0,
       "ebitda_usd": null,
-      "enterprise_value_usd": 4595564763,
-      "ev_ebitda": 5.34,
-      "ev_per_1p_boe_usd": 15.53,
-      "ev_per_boed_usd": 54709,
+      "enterprise_value_usd": 4372573288,
+      "ev_ebitda": 5.28,
+      "ev_per_1p_boe_usd": 14.77,
+      "ev_per_boed_usd": 52054,
       "exchange": "NYSE",
       "fcf_usd": 203000000,
-      "fcf_yield_pct": 5.8,
-      "high_52w": 92.27,
+      "fcf_yield_pct": 6.2,
+      "high_52w": 90.87,
       "hq_city": "Buenos Aires",
       "hq_coord": [
         -34.6037,
@@ -1704,23 +1704,23 @@
       "id": "pampa",
       "is_private": false,
       "low_52w": 60.63,
-      "market_cap_usd": 3481564763,
+      "market_cap_usd": 3258573288,
       "name": "Pampa Energía",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": 1114000000,
-      "pct_above_52w_low": 7.1,
+      "pct_above_52w_low": 0.3,
       "pct_gas": 85,
       "pct_liquids": 15,
-      "pct_off_52w_high": -29.6,
-      "pe_ttm": 5.2,
-      "price": 64.94999694824219,
+      "pct_off_52w_high": -33.1,
+      "pe_ttm": 4.86,
+      "price": 60.790000915527344,
       "price_currency": "USD",
       "production_kboed": 84,
       "realized_vol_1y_pct": 32.5,
       "reserves_1p_mmboe": 296,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": -28.0,
+      "return_1y_pct": -32.9,
       "revenue_usd": 1829000000,
       "roace_pct": 15.2,
       "rp_years": 10,
@@ -1731,7 +1731,7 @@
           "source": "sec-ifrs-full"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1740,7 +1740,7 @@
           "source": "Pampa Energía FY2025 (segmento E&P, Form 6-K)"
         }
       },
-      "ytd_return_pct": -26.2
+      "ytd_return_pct": -30.9
     },
     {
       "beta": null,
@@ -1810,7 +1810,7 @@
       "ytd_return_pct": null
     },
     {
-      "beta": 0.59,
+      "beta": 0.71,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "PXT",
@@ -1820,10 +1820,10 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CA",
-      "dividend_yield_pct": 7.98,
+      "dividend_yield_pct": 7.8,
       "ebitda_usd": null,
-      "enterprise_value_usd": 1783616640,
-      "ev_ebitda": 4.12,
+      "enterprise_value_usd": 1793602764,
+      "ev_ebitda": 4.13,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "TSX",
@@ -1838,23 +1838,23 @@
       "id": "parex",
       "is_private": false,
       "low_52w": 16.57,
-      "market_cap_usd": 1280834999,
+      "market_cap_usd": 1309312404,
       "name": "Parex Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 14.6,
+      "pct_above_52w_low": 16.9,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -36.9,
-      "pe_ttm": 2.2,
-      "price": 19.0,
+      "pct_off_52w_high": -35.7,
+      "pe_ttm": 2.25,
+      "price": 19.3799991607666,
       "price_currency": "CAD",
       "production_kboed": null,
       "realized_vol_1y_pct": 46.0,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 8.5,
+      "return_1y_pct": 11.1,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": null,
@@ -1865,7 +1865,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1874,10 +1874,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 5.9
+      "ytd_return_pct": 8.1
     },
     {
-      "beta": 0.58,
+      "beta": 0.64,
       "cagr_cfo_3y_pct": 30.7,
       "cagr_revenue_3y_pct": 32.7,
       "canonical_ticker": "PR",
@@ -1887,10 +1887,10 @@
       "cfo_usd": 2213499000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 2.97,
+      "dividend_yield_pct": 2.95,
       "ebitda_usd": null,
-      "enterprise_value_usd": 22411939656,
-      "ev_ebitda": 4.82,
+      "enterprise_value_usd": 22277743657,
+      "ev_ebitda": 4.84,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
@@ -1905,23 +1905,23 @@
       "id": "permian-resources",
       "is_private": false,
       "low_52w": 13.19,
-      "market_cap_usd": 18300996656,
+      "market_cap_usd": 18166800657,
       "name": "Permian Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": 4110943000,
-      "pct_above_52w_low": 65.5,
+      "pct_above_52w_low": 64.2,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -16.1,
-      "pe_ttm": 11.19,
-      "price": 21.81999969482422,
+      "pct_off_52w_high": -16.8,
+      "pe_ttm": 11.11,
+      "price": 21.65999984741211,
       "price_currency": "USD",
       "production_kboed": null,
       "realized_vol_1y_pct": 35.1,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 54.8,
+      "return_1y_pct": 51.6,
       "revenue_usd": 3120893000,
       "roace_pct": 7.5,
       "rp_years": null,
@@ -1932,7 +1932,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -1941,10 +1941,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 55.1
+      "ytd_return_pct": 54.0
     },
     {
-      "beta": -0.23,
+      "beta": -0.19,
       "cagr_cfo_3y_pct": 9.7,
       "cagr_revenue_3y_pct": 3.6,
       "canonical_ticker": "PBR",
@@ -1954,12 +1954,12 @@
       "cfo_usd": 49717000000,
       "corp_breakeven_usd_bbl": null,
       "country": "BR",
-      "dividend_yield_pct": 8.49,
+      "dividend_yield_pct": 8.67,
       "ebitda_usd": null,
-      "enterprise_value_usd": 119824027159,
-      "ev_ebitda": 1.52,
-      "ev_per_1p_boe_usd": 9.9,
-      "ev_per_boed_usd": 40075,
+      "enterprise_value_usd": 118986252647,
+      "ev_ebitda": 1.51,
+      "ev_per_1p_boe_usd": 9.83,
+      "ev_per_boed_usd": 39795,
       "exchange": "NYSE",
       "fcf_usd": null,
       "fcf_yield_pct": null,
@@ -1972,23 +1972,23 @@
       "id": "petrobras",
       "is_private": false,
       "low_52w": 11.06,
-      "market_cap_usd": 108072027159,
+      "market_cap_usd": 107234252647,
       "name": "Petrobras",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": 11752000000,
-      "pct_above_52w_low": 51.6,
+      "pct_above_52w_low": 50.4,
       "pct_gas": 19,
       "pct_liquids": 81,
-      "pct_off_52w_high": -35.9,
-      "pe_ttm": 4.01,
-      "price": 16.770000457763672,
+      "pct_off_52w_high": -36.4,
+      "pe_ttm": 3.98,
+      "price": 16.639999389648438,
       "price_currency": "USD",
       "production_kboed": 2990,
-      "realized_vol_1y_pct": 39.9,
+      "realized_vol_1y_pct": 39.4,
       "reserves_1p_mmboe": 12100,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 39.4,
+      "return_1y_pct": 41.8,
       "revenue_usd": 124474000000,
       "roace_pct": 33.7,
       "rp_years": 12.5,
@@ -1999,7 +1999,7 @@
           "source": "sec-ifrs-full"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2008,10 +2008,10 @@
           "source": "Petrobras FY2025 resultados y reservas probadas"
         }
       },
-      "ytd_return_pct": 46.8
+      "ytd_return_pct": 45.6
     },
     {
-      "beta": -0.18,
+      "beta": -0.17,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "RECV3",
@@ -2021,10 +2021,10 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "BR",
-      "dividend_yield_pct": 6.47,
+      "dividend_yield_pct": 6.76,
       "ebitda_usd": null,
-      "enterprise_value_usd": 846941658,
-      "ev_ebitda": 3.47,
+      "enterprise_value_usd": 796602692,
+      "ev_ebitda": 3.33,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "B3",
@@ -2039,23 +2039,23 @@
       "id": "petroreconcavo",
       "is_private": false,
       "low_52w": 8.89,
-      "market_cap_usd": 549702530,
+      "market_cap_usd": 511298095,
       "name": "PetroReconcavo",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 17.3,
+      "pct_above_52w_low": 11.4,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -22.6,
-      "pe_ttm": 4.99,
-      "price": 10.430000305175781,
+      "pct_off_52w_high": -26.4,
+      "pe_ttm": 4.74,
+      "price": 9.90999984741211,
       "price_currency": "BRL",
       "production_kboed": null,
       "realized_vol_1y_pct": 36.4,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 16.3,
+      "return_1y_pct": 7.1,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": null,
@@ -2066,7 +2066,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2075,7 +2075,7 @@
           "source": null
         }
       },
-      "ytd_return_pct": 10.9
+      "ytd_return_pct": 5.4
     },
     {
       "beta": null,
@@ -2145,7 +2145,7 @@
       "ytd_return_pct": null
     },
     {
-      "beta": 0.04,
+      "beta": 0.06,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "PRIO3",
@@ -2157,10 +2157,10 @@
       "country": "BR",
       "dividend_yield_pct": 0.0,
       "ebitda_usd": null,
-      "enterprise_value_usd": 12137706429,
-      "ev_ebitda": 4.13,
-      "ev_per_1p_boe_usd": 14.97,
-      "ev_per_boed_usd": 114507,
+      "enterprise_value_usd": 11613356146,
+      "ev_ebitda": 4.04,
+      "ev_per_1p_boe_usd": 14.32,
+      "ev_per_boed_usd": 109560,
       "exchange": "B3",
       "fcf_usd": null,
       "fcf_yield_pct": null,
@@ -2172,24 +2172,24 @@
       ],
       "id": "prio",
       "is_private": false,
-      "low_52w": 37.56,
-      "market_cap_usd": 8963060047,
+      "low_52w": 38.21,
+      "market_cap_usd": 8032572688,
       "name": "PRIO",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 67.9,
+      "pct_above_52w_low": 51.1,
       "pct_gas": 0,
       "pct_liquids": 100,
-      "pct_off_52w_high": -14.6,
-      "pe_ttm": 8.26,
-      "price": 63.04999923706055,
+      "pct_off_52w_high": -21.8,
+      "pe_ttm": 7.56,
+      "price": 57.720001220703125,
       "price_currency": "BRL",
       "production_kboed": 106,
-      "realized_vol_1y_pct": 38.6,
+      "realized_vol_1y_pct": 38.8,
       "reserves_1p_mmboe": 811,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 67.9,
+      "return_1y_pct": 46.7,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": 20.9,
@@ -2200,7 +2200,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2209,10 +2209,10 @@
           "source": "PRIO FY2025 resultados + certificación D&M"
         }
       },
-      "ytd_return_pct": 51.0
+      "ytd_return_pct": 38.2
     },
     {
-      "beta": 0.62,
+      "beta": 0.65,
       "cagr_cfo_3y_pct": 2.7,
       "cagr_revenue_3y_pct": 8.9,
       "canonical_ticker": "RRC",
@@ -2222,10 +2222,10 @@
       "cfo_usd": 977892000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 78.0,
+      "dividend_yield_pct": 81.0,
       "ebitda_usd": null,
-      "enterprise_value_usd": 12715039621,
-      "ev_ebitda": 7.73,
+      "enterprise_value_usd": 12355155561,
+      "ev_ebitda": 7.51,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
@@ -2240,23 +2240,23 @@
       "id": "range-resources",
       "is_private": false,
       "low_52w": 33.18,
-      "market_cap_usd": 11929915621,
+      "market_cap_usd": 11570031561,
       "name": "Range Resources",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": 785124000,
-      "pct_above_52w_low": 53.8,
+      "pct_above_52w_low": 49.2,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -9.5,
-      "pe_ttm": 13.4,
-      "price": 51.04999923706055,
+      "pct_off_52w_high": -12.2,
+      "pe_ttm": 13.13,
+      "price": 49.5099983215332,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 36.7,
+      "realized_vol_1y_pct": 36.1,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 31.3,
+      "return_1y_pct": 32.7,
       "revenue_usd": 3374872000,
       "roace_pct": null,
       "rp_years": null,
@@ -2267,7 +2267,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2276,10 +2276,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 45.7
+      "ytd_return_pct": 41.3
     },
     {
-      "beta": 0.79,
+      "beta": 0.87,
       "cagr_cfo_3y_pct": 5.8,
       "cagr_revenue_3y_pct": 4.1,
       "canonical_ticker": "SM",
@@ -2289,15 +2289,15 @@
       "cfo_usd": 1574000000,
       "corp_breakeven_usd_bbl": null,
       "country": "US",
-      "dividend_yield_pct": 3.01,
+      "dividend_yield_pct": 2.97,
       "ebitda_usd": null,
-      "enterprise_value_usd": 13501563904,
-      "ev_ebitda": 3.74,
+      "enterprise_value_usd": 14098512896,
+      "ev_ebitda": 3.91,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
       "fcf_usd": 1464000000,
-      "fcf_yield_pct": 21.1,
+      "fcf_yield_pct": 19.6,
       "high_52w": 41.29,
       "hq_city": "Denver",
       "hq_coord": [
@@ -2307,23 +2307,23 @@
       "id": "sm-energy",
       "is_private": false,
       "low_52w": 17.2,
-      "market_cap_usd": 6951870994,
+      "market_cap_usd": 7459512655,
       "name": "SM Energy",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 72.0,
+      "pct_above_52w_low": 84.5,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -28.4,
-      "pe_ttm": 6.33,
-      "price": 29.579999923706055,
+      "pct_off_52w_high": -23.1,
+      "pe_ttm": 6.89,
+      "price": 31.739999771118164,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 54.6,
+      "realized_vol_1y_pct": 55.2,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 55.0,
+      "return_1y_pct": 66.6,
       "revenue_usd": 2374000000,
       "roace_pct": 14.6,
       "rp_years": null,
@@ -2334,7 +2334,7 @@
           "source": "sec-us-gaap"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2343,10 +2343,10 @@
           "source": null
         }
       },
-      "ytd_return_pct": 57.9
+      "ytd_return_pct": 69.5
     },
     {
-      "beta": 0.47,
+      "beta": 0.53,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "SU",
@@ -2356,16 +2356,16 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CA",
-      "dividend_yield_pct": 2.86,
+      "dividend_yield_pct": 2.73,
       "ebitda_usd": null,
       "enterprise_value_usd": null,
-      "ev_ebitda": 3.49,
+      "ev_ebitda": 3.65,
       "ev_per_1p_boe_usd": null,
       "ev_per_boed_usd": null,
       "exchange": "NYSE",
       "fcf_usd": null,
       "fcf_yield_pct": null,
-      "high_52w": 79.48,
+      "high_52w": 78.94,
       "hq_city": "Calgary",
       "hq_coord": [
         51.0447,
@@ -2373,24 +2373,24 @@
       ],
       "id": "suncor",
       "is_private": false,
-      "low_52w": 41.35,
-      "market_cap_usd": 75681478552,
+      "low_52w": 41.07,
+      "market_cap_usd": 78202662431,
       "name": "Suncor Energy",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 59.0,
+      "pct_above_52w_low": 65.4,
       "pct_gas": null,
       "pct_liquids": null,
-      "pct_off_52w_high": -17.3,
-      "pe_ttm": 9.64,
-      "price": 65.73999786376953,
+      "pct_off_52w_high": -13.9,
+      "pe_ttm": 10.02,
+      "price": 67.93000030517578,
       "price_currency": "USD",
       "production_kboed": null,
-      "realized_vol_1y_pct": 30.0,
+      "realized_vol_1y_pct": 29.9,
       "reserves_1p_mmboe": null,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 49.8,
+      "return_1y_pct": 58.6,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": null,
@@ -2401,7 +2401,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2410,7 +2410,7 @@
           "source": null
         }
       },
-      "ytd_return_pct": 47.2
+      "ytd_return_pct": 53.2
     },
     {
       "beta": null,
@@ -2480,7 +2480,7 @@
       "ytd_return_pct": null
     },
     {
-      "beta": 0.39,
+      "beta": 0.41,
       "cagr_cfo_3y_pct": null,
       "cagr_revenue_3y_pct": null,
       "canonical_ticker": "TOU",
@@ -2490,7 +2490,7 @@
       "cfo_usd": null,
       "corp_breakeven_usd_bbl": null,
       "country": "CA",
-      "dividend_yield_pct": 3.27,
+      "dividend_yield_pct": 3.35,
       "ebitda_usd": null,
       "enterprise_value_usd": null,
       "ev_ebitda": null,
@@ -2508,23 +2508,23 @@
       "id": "tourmaline",
       "is_private": false,
       "low_52w": 57.05,
-      "market_cap_usd": 17606688935,
+      "market_cap_usd": 17011460517,
       "name": "Tourmaline Oil",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": null,
-      "pct_above_52w_low": 13.7,
+      "pct_above_52w_low": 9.6,
       "pct_gas": 77,
       "pct_liquids": 23,
-      "pct_off_52w_high": -5.5,
-      "pe_ttm": 31.04,
-      "price": 64.87000274658203,
+      "pct_off_52w_high": -8.9,
+      "pe_ttm": 29.92,
+      "price": 62.540000915527344,
       "price_currency": "CAD",
       "production_kboed": 638,
-      "realized_vol_1y_pct": 25.5,
+      "realized_vol_1y_pct": 25.4,
       "reserves_1p_mmboe": 3256,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 4.1,
+      "return_1y_pct": -0.8,
       "revenue_usd": null,
       "roace_pct": null,
       "rp_years": 14,
@@ -2535,7 +2535,7 @@
           "source": null
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2544,7 +2544,7 @@
           "source": "Tourmaline FY2025 producción/reservas récord"
         }
       },
-      "ytd_return_pct": 8.2
+      "ytd_return_pct": 4.3
     },
     {
       "beta": null,
@@ -2614,7 +2614,7 @@
       "ytd_return_pct": null
     },
     {
-      "beta": -0.57,
+      "beta": -0.51,
       "cagr_cfo_3y_pct": 72.0,
       "cagr_revenue_3y_pct": 43.1,
       "canonical_ticker": "VIST",
@@ -2626,13 +2626,13 @@
       "country": "MX",
       "dividend_yield_pct": 0.0,
       "ebitda_usd": 764009000,
-      "enterprise_value_usd": 6065688123,
-      "ev_ebitda": 3.49,
-      "ev_per_1p_boe_usd": 10.32,
-      "ev_per_boed_usd": 52745,
+      "enterprise_value_usd": 5769495942,
+      "ev_ebitda": 3.42,
+      "ev_per_1p_boe_usd": 9.81,
+      "ev_per_boed_usd": 50170,
       "exchange": "NYSE",
       "fcf_usd": 210746000,
-      "fcf_yield_pct": 3.7,
+      "fcf_yield_pct": 3.9,
       "high_52w": 79.25,
       "hq_city": "Ciudad de México",
       "hq_coord": [
@@ -2642,23 +2642,23 @@
       "id": "vista",
       "is_private": false,
       "low_52w": 43.88,
-      "market_cap_usd": 5724109123,
+      "market_cap_usd": 5427916942,
       "name": "Vista Energy",
       "net_acreage_k": 228,
       "net_debt_to_ebitda": 0.45,
       "net_debt_usd": 341579000,
-      "pct_above_52w_low": 18.3,
+      "pct_above_52w_low": 12.4,
       "pct_gas": 13,
       "pct_liquids": 87,
-      "pct_off_52w_high": -34.5,
-      "pe_ttm": 7.32,
-      "price": 51.93000030517578,
+      "pct_off_52w_high": -37.8,
+      "pe_ttm": 6.95,
+      "price": 49.310001373291016,
       "price_currency": "USD",
       "production_kboed": 115,
-      "realized_vol_1y_pct": 45.4,
+      "realized_vol_1y_pct": 45.1,
       "reserves_1p_mmboe": 588,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": 5.8,
+      "return_1y_pct": -3.1,
       "revenue_usd": 1187660000,
       "roace_pct": 27.4,
       "rp_years": 14,
@@ -2669,7 +2669,7 @@
           "source": "sec-ifrs-full"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2678,10 +2678,10 @@
           "source": "Vista Energy FY2025 reservas (OGJ + SEC 6-K)"
         }
       },
-      "ytd_return_pct": 6.4
+      "ytd_return_pct": 1.0
     },
     {
-      "beta": -0.1,
+      "beta": -0.03,
       "cagr_cfo_3y_pct": 26.6,
       "cagr_revenue_3y_pct": 21.3,
       "canonical_ticker": "YPF",
@@ -2693,10 +2693,10 @@
       "country": "AR",
       "dividend_yield_pct": 0.0,
       "ebitda_usd": null,
-      "enterprise_value_usd": 18931586816,
+      "enterprise_value_usd": 18711331112,
       "ev_ebitda": 1.0,
-      "ev_per_1p_boe_usd": 14.74,
-      "ev_per_boed_usd": 35923,
+      "ev_per_1p_boe_usd": 14.57,
+      "ev_per_boed_usd": 35505,
       "exchange": "NYSE",
       "fcf_usd": null,
       "fcf_yield_pct": null,
@@ -2709,23 +2709,23 @@
       "id": "ypf",
       "is_private": false,
       "low_52w": 31.45,
-      "market_cap_usd": 13022586816,
+      "market_cap_usd": 12802331112,
       "name": "YPF",
       "net_acreage_k": null,
       "net_debt_to_ebitda": null,
       "net_debt_usd": 5909000000,
-      "pct_above_52w_low": 5.3,
+      "pct_above_52w_low": 3.5,
       "pct_gas": 40,
       "pct_liquids": 60,
-      "pct_off_52w_high": -42.5,
-      "pe_ttm": 6.02,
-      "price": 33.11000061035156,
+      "pct_off_52w_high": -43.5,
+      "pe_ttm": 5.99,
+      "price": 32.54999923706055,
       "price_currency": "USD",
       "production_kboed": 527,
-      "realized_vol_1y_pct": 40.0,
+      "realized_vol_1y_pct": 40.5,
       "reserves_1p_mmboe": 1284,
       "reserves_2p_mmboe": null,
-      "return_1y_pct": -9.1,
+      "return_1y_pct": -9.4,
       "revenue_usd": 17311000000,
       "roace_pct": -6.1,
       "rp_years": 6.7,
@@ -2736,7 +2736,7 @@
           "source": "sec-ifrs-full"
         },
         "market": {
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-08",
           "source": "yfinance"
         },
         "operational": {
@@ -2745,10 +2745,10 @@
           "source": "YPF FY2025 (Form 6-K)"
         }
       },
-      "ytd_return_pct": -8.8
+      "ytd_return_pct": -10.3
     }
   ],
-  "generated_at": "2026-11-30T23:48:07+00:00",
+  "generated_at": "2026-12-08T00:07:57+00:00",
   "source": "pipeline",
-  "source_date": "2026-11-30"
+  "source_date": "2026-12-08"
 }
