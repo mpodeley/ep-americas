@@ -74,7 +74,7 @@
       "source": "sec-us-gaap"
     },
     "market": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-08",
       "source": "yfinance"
     },
     "operational": {
@@ -84,7 +84,7 @@
     }
   },
   "row": {
-    "beta": 0.48,
+    "beta": 0.52,
     "cagr_cfo_3y_pct": 11.6,
     "cagr_revenue_3y_pct": 17.3,
     "canonical_ticker": "AR",
@@ -112,23 +112,23 @@
     "id": "antero",
     "is_private": false,
     "low_52w": 31.38,
-    "market_cap_usd": 11489957713,
+    "market_cap_usd": 11112180574,
     "name": "Antero Resources",
     "net_acreage_k": null,
     "net_debt_to_ebitda": null,
     "net_debt_usd": null,
-    "pct_above_52w_low": 19.2,
+    "pct_above_52w_low": 15.3,
     "pct_gas": null,
     "pct_liquids": null,
-    "pct_off_52w_high": -17.1,
-    "pe_ttm": 8.39,
-    "price": 37.40999984741211,
+    "pct_off_52w_high": -19.9,
+    "pe_ttm": 8.17,
+    "price": 36.18000030517578,
     "price_currency": "USD",
     "production_kboed": null,
-    "realized_vol_1y_pct": 37.3,
+    "realized_vol_1y_pct": 37.2,
     "reserves_1p_mmboe": null,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": 4.6,
+    "return_1y_pct": -3.0,
     "revenue_usd": 4681972000,
     "roace_pct": 3.4,
     "rp_years": null,
@@ -139,7 +139,7 @@
         "source": "sec-us-gaap"
       },
       "market": {
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-08",
         "source": "yfinance"
       },
       "operational": {
@@ -148,7 +148,7 @@
         "source": null
       }
     },
-    "ytd_return_pct": 9.4
+    "ytd_return_pct": 5.8
   },
   "wikidata": {
     "founded": 2002,
