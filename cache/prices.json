@@ -1,23 +1,23 @@
 {
   "antero": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 45.15,
     "low_52w": 31.38,
-    "pct_above_52w_low": 15.3,
-    "pct_off_52w_high": -19.9,
-    "realized_vol_1y_pct": 37.2,
-    "return_1y_pct": -3.0,
-    "ytd_return_pct": 5.8
+    "pct_above_52w_low": 5.5,
+    "pct_off_52w_high": -26.6,
+    "realized_vol_1y_pct": 37.6,
+    "return_1y_pct": -5.0,
+    "ytd_return_pct": -3.2
   },
   "apa": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 52.82,
     "low_52w": 22.74,
-    "pct_above_52w_low": 95.1,
-    "pct_off_52w_high": -16.0,
-    "realized_vol_1y_pct": 44.8,
-    "return_1y_pct": 74.6,
-    "ytd_return_pct": 80.0
+    "pct_above_52w_low": 74.2,
+    "pct_off_52w_high": -25.0,
+    "realized_vol_1y_pct": 45.7,
+    "return_1y_pct": 61.2,
+    "ytd_return_pct": 60.7
   },
   "arc-resources": {
     "as_of": "2026-10-05",
@@ -30,84 +30,84 @@
     "ytd_return_pct": 32.3
   },
   "baytex": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 5.53,
     "low_52w": 2.98,
-    "pct_above_52w_low": 32.6,
-    "pct_off_52w_high": -28.6,
-    "realized_vol_1y_pct": 42.4,
-    "return_1y_pct": 25.9,
-    "ytd_return_pct": 21.0
+    "pct_above_52w_low": 24.9,
+    "pct_off_52w_high": -32.7,
+    "realized_vol_1y_pct": 42.9,
+    "return_1y_pct": 21.3,
+    "ytd_return_pct": 13.9
   },
   "brava": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 21.69,
-    "low_52w": 11.76,
-    "pct_above_52w_low": 2.1,
-    "pct_off_52w_high": -44.6,
-    "realized_vol_1y_pct": 43.2,
-    "return_1y_pct": -10.9,
-    "ytd_return_pct": -27.5
+    "low_52w": 10.83,
+    "pct_above_52w_low": 0.0,
+    "pct_off_52w_high": -50.1,
+    "realized_vol_1y_pct": 44.0,
+    "return_1y_pct": -20.7,
+    "ytd_return_pct": -34.6
   },
   "cenovus": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 33.92,
     "low_52w": 15.59,
-    "pct_above_52w_low": 79.1,
-    "pct_off_52w_high": -17.7,
-    "realized_vol_1y_pct": 37.5,
-    "return_1y_pct": 58.2,
-    "ytd_return_pct": 61.9
+    "pct_above_52w_low": 64.7,
+    "pct_off_52w_high": -24.3,
+    "realized_vol_1y_pct": 38.2,
+    "return_1y_pct": 48.0,
+    "ytd_return_pct": 48.9
   },
   "chevron": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 233.58,
     "low_52w": 141.59,
-    "pct_above_52w_low": 49.7,
-    "pct_off_52w_high": -9.2,
-    "realized_vol_1y_pct": 24.9,
-    "return_1y_pct": 47.8,
-    "ytd_return_pct": 41.0
+    "pct_above_52w_low": 39.1,
+    "pct_off_52w_high": -15.7,
+    "realized_vol_1y_pct": 25.5,
+    "return_1y_pct": 36.2,
+    "ytd_return_pct": 30.9
   },
   "chord": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 156.64,
     "low_52w": 85.29,
-    "pct_above_52w_low": 48.4,
-    "pct_off_52w_high": -19.2,
-    "realized_vol_1y_pct": 40.9,
-    "return_1y_pct": 35.1,
-    "ytd_return_pct": 38.8
+    "pct_above_52w_low": 36.8,
+    "pct_off_52w_high": -25.5,
+    "realized_vol_1y_pct": 41.7,
+    "return_1y_pct": 27.2,
+    "ytd_return_pct": 28.0
   },
   "cnrl": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 56.11,
     "low_52w": 29.73,
-    "pct_above_52w_low": 58.1,
-    "pct_off_52w_high": -16.2,
-    "realized_vol_1y_pct": 32.7,
-    "return_1y_pct": 42.0,
-    "ytd_return_pct": 40.9
+    "pct_above_52w_low": 48.5,
+    "pct_off_52w_high": -21.4,
+    "realized_vol_1y_pct": 33.1,
+    "return_1y_pct": 40.1,
+    "ytd_return_pct": 32.3
   },
   "comstock": {
-    "as_of": "2026-12-08",
-    "high_52w": 24.8,
-    "low_52w": 11.41,
-    "pct_above_52w_low": 3.1,
-    "pct_off_52w_high": -52.6,
-    "realized_vol_1y_pct": 55.0,
-    "return_1y_pct": -52.6,
-    "ytd_return_pct": -50.1
+    "as_of": "2026-12-15",
+    "high_52w": 24.67,
+    "low_52w": 10.16,
+    "pct_above_52w_low": 0.0,
+    "pct_off_52w_high": -58.8,
+    "realized_vol_1y_pct": 54.9,
+    "return_1y_pct": -53.2,
+    "ytd_return_pct": -56.9
   },
   "conocophillips": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 153.02,
     "low_52w": 88.23,
-    "pct_above_52w_low": 54.2,
-    "pct_off_52w_high": -11.1,
-    "realized_vol_1y_pct": 31.8,
-    "return_1y_pct": 50.6,
-    "ytd_return_pct": 44.7
+    "pct_above_52w_low": 42.0,
+    "pct_off_52w_high": -18.1,
+    "realized_vol_1y_pct": 32.1,
+    "return_1y_pct": 36.6,
+    "ytd_return_pct": 33.3
   },
   "coterra": {
     "as_of": "2026-07-02",
@@ -120,74 +120,74 @@
     "ytd_return_pct": 23.3
   },
   "devon": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 52.15,
     "low_52w": 33.83,
-    "pct_above_52w_low": 28.0,
-    "pct_off_52w_high": -17.0,
-    "realized_vol_1y_pct": 36.7,
-    "return_1y_pct": 18.2,
-    "ytd_return_pct": 16.5
+    "pct_above_52w_low": 19.7,
+    "pct_off_52w_high": -22.3,
+    "realized_vol_1y_pct": 36.8,
+    "return_1y_pct": 14.1,
+    "ytd_return_pct": 9.0
   },
   "diamondback": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 210.7,
     "low_52w": 137.19,
-    "pct_above_52w_low": 31.3,
-    "pct_off_52w_high": -14.5,
-    "realized_vol_1y_pct": 34.0,
-    "return_1y_pct": 17.1,
-    "ytd_return_pct": 21.1
+    "pct_above_52w_low": 20.9,
+    "pct_off_52w_high": -21.3,
+    "realized_vol_1y_pct": 34.6,
+    "return_1y_pct": 10.2,
+    "ytd_return_pct": 11.4
   },
   "ecopetrol": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 18.26,
     "low_52w": 8.77,
-    "pct_above_52w_low": 42.6,
-    "pct_off_52w_high": -31.5,
-    "realized_vol_1y_pct": 41.0,
-    "return_1y_pct": 31.8,
-    "ytd_return_pct": 28.5
+    "pct_above_52w_low": 41.0,
+    "pct_off_52w_high": -32.3,
+    "realized_vol_1y_pct": 41.1,
+    "return_1y_pct": 34.8,
+    "ytd_return_pct": 27.0
   },
   "eog": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 165.54,
     "low_52w": 98.64,
-    "pct_above_52w_low": 51.7,
-    "pct_off_52w_high": -9.6,
-    "realized_vol_1y_pct": 30.6,
-    "return_1y_pct": 39.5,
-    "ytd_return_pct": 43.9
+    "pct_above_52w_low": 40.4,
+    "pct_off_52w_high": -16.3,
+    "realized_vol_1y_pct": 31.0,
+    "return_1y_pct": 34.9,
+    "ytd_return_pct": 33.2
   },
   "eqt": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 67.32,
     "low_52w": 48.41,
-    "pct_above_52w_low": 3.8,
-    "pct_off_52w_high": -25.4,
+    "pct_above_52w_low": 0.5,
+    "pct_off_52w_high": -27.8,
     "realized_vol_1y_pct": 29.5,
-    "return_1y_pct": -13.3,
-    "ytd_return_pct": -4.9
+    "return_1y_pct": -10.8,
+    "ytd_return_pct": -7.9
   },
   "expand-energy": {
-    "as_of": "2026-12-08",
-    "high_52w": 116.25,
+    "as_of": "2026-12-15",
+    "high_52w": 111.83,
     "low_52w": 80.79,
-    "pct_above_52w_low": 3.4,
-    "pct_off_52w_high": -28.1,
+    "pct_above_52w_low": 1.1,
+    "pct_off_52w_high": -27.0,
     "realized_vol_1y_pct": 29.7,
-    "return_1y_pct": -28.1,
-    "ytd_return_pct": -22.0
+    "return_1y_pct": -24.3,
+    "ytd_return_pct": -23.8
   },
   "exxonmobil": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 186.08,
     "low_52w": 111.72,
-    "pct_above_52w_low": 45.1,
-    "pct_off_52w_high": -12.9,
-    "realized_vol_1y_pct": 27.5,
-    "return_1y_pct": 43.5,
-    "ytd_return_pct": 35.7
+    "pct_above_52w_low": 35.4,
+    "pct_off_52w_high": -18.7,
+    "realized_vol_1y_pct": 28.0,
+    "return_1y_pct": 31.8,
+    "ytd_return_pct": 26.6
   },
   "frontera": {
     "as_of": "2026-07-02",
@@ -200,183 +200,183 @@
     "ytd_return_pct": 109.5
   },
   "geopark": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 11.97,
     "low_52w": 6.95,
-    "pct_above_52w_low": 26.6,
-    "pct_off_52w_high": -26.5,
-    "realized_vol_1y_pct": 48.8,
-    "return_1y_pct": 8.9,
-    "ytd_return_pct": 21.7
+    "pct_above_52w_low": 13.8,
+    "pct_off_52w_high": -33.9,
+    "realized_vol_1y_pct": 48.6,
+    "return_1y_pct": 10.8,
+    "ytd_return_pct": 9.4
   },
   "gran-tierra": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 11.73,
     "low_52w": 3.76,
-    "pct_above_52w_low": 143.1,
-    "pct_off_52w_high": -22.1,
-    "realized_vol_1y_pct": 73.5,
-    "return_1y_pct": 94.1,
-    "ytd_return_pct": 116.1
+    "pct_above_52w_low": 153.5,
+    "pct_off_52w_high": -18.8,
+    "realized_vol_1y_pct": 72.6,
+    "return_1y_pct": 144.4,
+    "ytd_return_pct": 125.3
   },
   "imperial-oil": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 137.43,
     "low_52w": 82.06,
-    "pct_above_52w_low": 48.9,
-    "pct_off_52w_high": -11.1,
-    "realized_vol_1y_pct": 30.5,
-    "return_1y_pct": 37.6,
-    "ytd_return_pct": 39.9
+    "pct_above_52w_low": 38.6,
+    "pct_off_52w_high": -17.2,
+    "realized_vol_1y_pct": 31.1,
+    "return_1y_pct": 29.2,
+    "ytd_return_pct": 30.3
   },
   "matador": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 63.95,
     "low_52w": 38.71,
-    "pct_above_52w_low": 25.6,
-    "pct_off_52w_high": -24.0,
-    "realized_vol_1y_pct": 43.3,
-    "return_1y_pct": 12.9,
-    "ytd_return_pct": 15.6
+    "pct_above_52w_low": 10.0,
+    "pct_off_52w_high": -33.4,
+    "realized_vol_1y_pct": 44.3,
+    "return_1y_pct": 1.6,
+    "ytd_return_pct": 1.3
   },
   "occidental": {
-    "as_of": "2026-12-08",
-    "high_52w": 65.63,
-    "low_52w": 38.38,
-    "pct_above_52w_low": 42.2,
-    "pct_off_52w_high": -16.9,
-    "realized_vol_1y_pct": 35.9,
-    "return_1y_pct": 34.5,
-    "ytd_return_pct": 30.5
+    "as_of": "2026-12-15",
+    "high_52w": 65.3,
+    "low_52w": 38.18,
+    "pct_above_52w_low": 28.7,
+    "pct_off_52w_high": -24.8,
+    "realized_vol_1y_pct": 36.3,
+    "return_1y_pct": 24.6,
+    "ytd_return_pct": 18.2
   },
   "ovintiv": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 72.62,
     "low_52w": 36.42,
-    "pct_above_52w_low": 69.1,
-    "pct_off_52w_high": -15.2,
-    "realized_vol_1y_pct": 36.5,
-    "return_1y_pct": 50.6,
-    "ytd_return_pct": 54.5
+    "pct_above_52w_low": 50.0,
+    "pct_off_52w_high": -24.8,
+    "realized_vol_1y_pct": 37.3,
+    "return_1y_pct": 41.4,
+    "ytd_return_pct": 37.0
   },
   "pampa": {
-    "as_of": "2026-12-08",
-    "high_52w": 90.87,
+    "as_of": "2026-12-15",
+    "high_52w": 89.65,
     "low_52w": 60.63,
-    "pct_above_52w_low": 0.3,
-    "pct_off_52w_high": -33.1,
-    "realized_vol_1y_pct": 32.5,
-    "return_1y_pct": -32.9,
-    "ytd_return_pct": -30.9
+    "pct_above_52w_low": 6.7,
+    "pct_off_52w_high": -27.8,
+    "realized_vol_1y_pct": 32.6,
+    "return_1y_pct": -27.6,
+    "ytd_return_pct": -26.5
   },
   "parex": {
-    "as_of": "2026-12-08",
-    "high_52w": 30.13,
-    "low_52w": 16.57,
-    "pct_above_52w_low": 16.9,
-    "pct_off_52w_high": -35.7,
-    "realized_vol_1y_pct": 46.0,
-    "return_1y_pct": 11.1,
-    "ytd_return_pct": 8.1
+    "as_of": "2026-12-15",
+    "high_52w": 29.53,
+    "low_52w": 16.25,
+    "pct_above_52w_low": 13.2,
+    "pct_off_52w_high": -37.7,
+    "realized_vol_1y_pct": 46.6,
+    "return_1y_pct": 7.5,
+    "ytd_return_pct": 4.7
   },
   "permian-resources": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 26.02,
     "low_52w": 13.19,
-    "pct_above_52w_low": 64.2,
-    "pct_off_52w_high": -16.8,
-    "realized_vol_1y_pct": 35.1,
-    "return_1y_pct": 51.6,
-    "ytd_return_pct": 54.0
+    "pct_above_52w_low": 44.5,
+    "pct_off_52w_high": -26.8,
+    "realized_vol_1y_pct": 36.3,
+    "return_1y_pct": 36.8,
+    "ytd_return_pct": 35.4
   },
   "petrobras": {
-    "as_of": "2026-12-08",
-    "high_52w": 26.16,
-    "low_52w": 11.06,
-    "pct_above_52w_low": 50.4,
-    "pct_off_52w_high": -36.4,
-    "realized_vol_1y_pct": 39.4,
-    "return_1y_pct": 41.8,
-    "ytd_return_pct": 45.6
+    "as_of": "2026-12-15",
+    "high_52w": 25.51,
+    "low_52w": 10.78,
+    "pct_above_52w_low": 43.0,
+    "pct_off_52w_high": -39.5,
+    "realized_vol_1y_pct": 39.8,
+    "return_1y_pct": 35.5,
+    "ytd_return_pct": 38.4
   },
   "petroreconcavo": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 13.47,
     "low_52w": 8.89,
-    "pct_above_52w_low": 11.4,
-    "pct_off_52w_high": -26.4,
-    "realized_vol_1y_pct": 36.4,
-    "return_1y_pct": 7.1,
-    "ytd_return_pct": 5.4
+    "pct_above_52w_low": 2.9,
+    "pct_off_52w_high": -32.1,
+    "realized_vol_1y_pct": 36.9,
+    "return_1y_pct": -0.5,
+    "ytd_return_pct": -2.7
   },
   "prio": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 73.8,
     "low_52w": 38.21,
-    "pct_above_52w_low": 51.1,
-    "pct_off_52w_high": -21.8,
-    "realized_vol_1y_pct": 38.8,
-    "return_1y_pct": 46.7,
-    "ytd_return_pct": 38.2
+    "pct_above_52w_low": 44.1,
+    "pct_off_52w_high": -25.4,
+    "realized_vol_1y_pct": 39.5,
+    "return_1y_pct": 39.4,
+    "ytd_return_pct": 31.9
   },
   "range-resources": {
-    "as_of": "2026-12-08",
-    "high_52w": 56.38,
-    "low_52w": 33.18,
-    "pct_above_52w_low": 49.2,
-    "pct_off_52w_high": -12.2,
-    "realized_vol_1y_pct": 36.1,
-    "return_1y_pct": 32.7,
-    "ytd_return_pct": 41.3
+    "as_of": "2026-12-15",
+    "high_52w": 56.26,
+    "low_52w": 33.12,
+    "pct_above_52w_low": 43.9,
+    "pct_off_52w_high": -15.3,
+    "realized_vol_1y_pct": 36.2,
+    "return_1y_pct": 34.6,
+    "ytd_return_pct": 36.2
   },
   "sm-energy": {
-    "as_of": "2026-12-08",
-    "high_52w": 41.29,
-    "low_52w": 17.2,
-    "pct_above_52w_low": 84.5,
-    "pct_off_52w_high": -23.1,
-    "realized_vol_1y_pct": 55.2,
-    "return_1y_pct": 66.6,
-    "ytd_return_pct": 69.5
+    "as_of": "2026-12-15",
+    "high_52w": 40.95,
+    "low_52w": 17.06,
+    "pct_above_52w_low": 57.0,
+    "pct_off_52w_high": -34.6,
+    "realized_vol_1y_pct": 56.0,
+    "return_1y_pct": 45.7,
+    "ytd_return_pct": 44.2
   },
   "suncor": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 78.94,
     "low_52w": 41.07,
-    "pct_above_52w_low": 65.4,
-    "pct_off_52w_high": -13.9,
-    "realized_vol_1y_pct": 29.9,
-    "return_1y_pct": 58.6,
-    "ytd_return_pct": 53.2
+    "pct_above_52w_low": 56.7,
+    "pct_off_52w_high": -18.5,
+    "realized_vol_1y_pct": 30.5,
+    "return_1y_pct": 51.5,
+    "ytd_return_pct": 45.1
   },
   "tourmaline": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 68.64,
     "low_52w": 57.05,
-    "pct_above_52w_low": 9.6,
-    "pct_off_52w_high": -8.9,
-    "realized_vol_1y_pct": 25.4,
-    "return_1y_pct": -0.8,
-    "ytd_return_pct": 4.3
+    "pct_above_52w_low": 7.5,
+    "pct_off_52w_high": -10.6,
+    "realized_vol_1y_pct": 25.6,
+    "return_1y_pct": 0.5,
+    "ytd_return_pct": 2.3
   },
   "vista": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 79.25,
     "low_52w": 43.88,
-    "pct_above_52w_low": 12.4,
-    "pct_off_52w_high": -37.8,
-    "realized_vol_1y_pct": 45.1,
-    "return_1y_pct": -3.1,
-    "ytd_return_pct": 1.0
+    "pct_above_52w_low": 11.8,
+    "pct_off_52w_high": -38.1,
+    "realized_vol_1y_pct": 45.2,
+    "return_1y_pct": -0.4,
+    "ytd_return_pct": 0.5
   },
   "ypf": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-15",
     "high_52w": 57.61,
     "low_52w": 31.45,
-    "pct_above_52w_low": 3.5,
-    "pct_off_52w_high": -43.5,
-    "realized_vol_1y_pct": 40.5,
-    "return_1y_pct": -9.4,
-    "ytd_return_pct": -10.3
+    "pct_above_52w_low": 8.8,
+    "pct_off_52w_high": -40.6,
+    "realized_vol_1y_pct": 40.7,
+    "return_1y_pct": -2.6,
+    "ytd_return_pct": -5.7
   }
 }

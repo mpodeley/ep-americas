@@ -74,7 +74,7 @@
       "source": "sec-us-gaap"
     },
     "market": {
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "source": "yfinance"
     },
     "operational": {
@@ -96,14 +96,14 @@
     "country": "US",
     "dividend_yield_pct": 0.0,
     "ebitda_usd": 834505000,
-    "enterprise_value_usd": 6398187603,
-    "ev_ebitda": 6.76,
+    "enterprise_value_usd": 5928405649,
+    "ev_ebitda": 6.15,
     "ev_per_1p_boe_usd": null,
     "ev_per_boed_usd": null,
     "exchange": "NYSE",
     "fcf_usd": -408240000,
-    "fcf_yield_pct": -11.8,
-    "high_52w": 24.8,
+    "fcf_yield_pct": -13.7,
+    "high_52w": 24.67,
     "hq_city": "Frisco",
     "hq_coord": [
       33.1507,
@@ -111,24 +111,24 @@
     ],
     "id": "comstock",
     "is_private": false,
-    "low_52w": 11.41,
-    "market_cap_usd": 3452896603,
+    "low_52w": 10.16,
+    "market_cap_usd": 2983114649,
     "name": "Comstock Resources",
     "net_acreage_k": null,
     "net_debt_to_ebitda": 3.53,
     "net_debt_usd": 2945291000,
-    "pct_above_52w_low": 3.1,
+    "pct_above_52w_low": 0.0,
     "pct_gas": null,
     "pct_liquids": null,
-    "pct_off_52w_high": -52.6,
-    "pe_ttm": 7.54,
-    "price": 11.760000228881836,
+    "pct_off_52w_high": -58.8,
+    "pe_ttm": 6.73,
+    "price": 10.15999984741211,
     "price_currency": "USD",
     "production_kboed": null,
-    "realized_vol_1y_pct": 55.0,
+    "realized_vol_1y_pct": 54.9,
     "reserves_1p_mmboe": null,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": -52.6,
+    "return_1y_pct": -53.2,
     "revenue_usd": null,
     "roace_pct": 4.0,
     "rp_years": null,
@@ -139,7 +139,7 @@
         "source": "sec-us-gaap"
       },
       "market": {
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-15",
         "source": "yfinance"
       },
       "operational": {
@@ -148,7 +148,7 @@
         "source": null
       }
     },
-    "ytd_return_pct": -50.1
+    "ytd_return_pct": -56.9
   },
   "wikidata": {}
 }

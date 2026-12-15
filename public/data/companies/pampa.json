@@ -74,7 +74,7 @@
       "source": "sec-ifrs-full"
     },
     "market": {
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "source": "yfinance"
     },
     "operational": {
@@ -96,14 +96,14 @@
     "country": "AR",
     "dividend_yield_pct": 0.0,
     "ebitda_usd": null,
-    "enterprise_value_usd": 4372573288,
-    "ev_ebitda": 5.28,
-    "ev_per_1p_boe_usd": 14.77,
-    "ev_per_boed_usd": 52054,
+    "enterprise_value_usd": 4581628077,
+    "ev_ebitda": 5.42,
+    "ev_per_1p_boe_usd": 15.48,
+    "ev_per_boed_usd": 54543,
     "exchange": "NYSE",
     "fcf_usd": 203000000,
-    "fcf_yield_pct": 6.2,
-    "high_52w": 90.87,
+    "fcf_yield_pct": 5.9,
+    "high_52w": 89.65,
     "hq_city": "Buenos Aires",
     "hq_coord": [
       -34.6037,
@@ -112,23 +112,23 @@
     "id": "pampa",
     "is_private": false,
     "low_52w": 60.63,
-    "market_cap_usd": 3258573288,
+    "market_cap_usd": 3467628077,
     "name": "Pampa Energía",
     "net_acreage_k": null,
     "net_debt_to_ebitda": null,
     "net_debt_usd": 1114000000,
-    "pct_above_52w_low": 0.3,
+    "pct_above_52w_low": 6.7,
     "pct_gas": 85,
     "pct_liquids": 15,
-    "pct_off_52w_high": -33.1,
-    "pe_ttm": 4.86,
-    "price": 60.790000915527344,
+    "pct_off_52w_high": -27.8,
+    "pe_ttm": 5.18,
+    "price": 64.69000244140625,
     "price_currency": "USD",
     "production_kboed": 84,
-    "realized_vol_1y_pct": 32.5,
+    "realized_vol_1y_pct": 32.6,
     "reserves_1p_mmboe": 296,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": -32.9,
+    "return_1y_pct": -27.6,
     "revenue_usd": 1829000000,
     "roace_pct": 15.2,
     "rp_years": 10,
@@ -139,7 +139,7 @@
         "source": "sec-ifrs-full"
       },
       "market": {
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-15",
         "source": "yfinance"
       },
       "operational": {
@@ -148,7 +148,7 @@
         "source": "Pampa Energía FY2025 (segmento E&P, Form 6-K)"
       }
     },
-    "ytd_return_pct": -30.9
+    "ytd_return_pct": -26.5
   },
   "wikidata": {
     "founded": 2005,
