@@ -74,7 +74,7 @@
       "source": "sec-us-gaap"
     },
     "market": {
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "source": "yfinance"
     },
     "operational": {
@@ -94,10 +94,10 @@
     "cfo_usd": 1819851000,
     "corp_breakeven_usd_bbl": null,
     "country": "US",
-    "dividend_yield_pct": 4.08,
+    "dividend_yield_pct": 4.46,
     "ebitda_usd": 1871744000,
-    "enterprise_value_usd": 7538642153,
-    "ev_ebitda": 2.71,
+    "enterprise_value_usd": 7012660406,
+    "ev_ebitda": 2.51,
     "ev_per_1p_boe_usd": null,
     "ev_per_boed_usd": null,
     "exchange": "NASDAQ",
@@ -112,23 +112,23 @@
     "id": "chord",
     "is_private": false,
     "low_52w": 85.29,
-    "market_cap_usd": 6732992153,
+    "market_cap_usd": 6207010406,
     "name": "Chord Energy",
     "net_acreage_k": null,
     "net_debt_to_ebitda": 0.43,
     "net_debt_usd": 805650000,
-    "pct_above_52w_low": 48.4,
+    "pct_above_52w_low": 36.8,
     "pct_gas": null,
     "pct_liquids": null,
-    "pct_off_52w_high": -19.2,
-    "pe_ttm": 8.06,
-    "price": 126.5999984741211,
+    "pct_off_52w_high": -25.5,
+    "pe_ttm": 7.32,
+    "price": 116.70999908447266,
     "price_currency": "USD",
     "production_kboed": null,
-    "realized_vol_1y_pct": 40.9,
+    "realized_vol_1y_pct": 41.7,
     "reserves_1p_mmboe": null,
     "reserves_2p_mmboe": null,
-    "return_1y_pct": 35.1,
+    "return_1y_pct": 27.2,
     "revenue_usd": 3896641000,
     "roace_pct": 14.9,
     "rp_years": null,
@@ -139,7 +139,7 @@
         "source": "sec-us-gaap"
       },
       "market": {
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-15",
         "source": "yfinance"
       },
       "operational": {
@@ -148,7 +148,7 @@
         "source": null
       }
     },
-    "ytd_return_pct": 38.8
+    "ytd_return_pct": 28.0
   },
   "wikidata": {
     "founded": 1980,
